@@ -112,6 +112,7 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 100147,Quadra St at Caledonia Ave,48.43103,-123.35851,0,100147
 100148,Esquimalt Rd at Catherine St,48.43047,-123.38525,0,100148
 100149,Tyee Rd at Wilson St,48.43109,-123.37873,0,100149
+100150,Pandora Ave at Cook St,48.42725,-123.35385,0,100150
 100151,Wilson St at Tyee Rd,48.43148,-123.3793,0,100151
 100152,Bay St at Wilson St,48.43262,-123.38278,0,100152
 100153,Fort St at Linden Ave,48.42294,-123.35025,0,100153
@@ -2125,6 +2126,7 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 102386,Lands End Rd at Hwy 17,48.68394,-123.41386,0,102386
 102387,Hwy 17 at Lands End Rd,48.6841,-123.41248,0,102387
 102388,Wain Rd at Derrick Rd,48.67701,-123.47108,0,102388
+102389,W Saanich Rd at Birch Rd,48.6792,-123.45768,0,102389
 102390,Rocky Point Rd at Cook Rd,48.36275,-123.56748,0,102390
 102391,Madrona Dr at Cromar Rd,48.67555,-123.4823,0,102391
 102392,Otter Point Rd at Young Lake Rd,48.3961,-123.76795,0,102392
@@ -2134,8 +2136,10 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 102396,Wain Rd at Deep Cove Rd,48.67707,-123.47832,0,102396
 102397,Rocky Point Rd at Pedder Bay Dr,48.3516,-123.58209,0,102397
 102398,Rocky Point Rd at Matheson Lake Park Rd,48.35175,-123.58234,0,102398
+102399,W Saanich Rd at Clayton Rd,48.681,-123.45768,0,102399
 102400,Lands End Rd at Woodpecker Pl,48.68565,-123.41672,0,102400
 102401,Madrona Dr at Wain Rd,48.67669,-123.48477,0,102401
+102402,W Saanich Rd at Maple Rd,48.68241,-123.45768,0,102402
 102403,E Sooke Rd at Seedtree Rd,48.35,-123.63717,0,102403
 102404,Swartz Bay Ferry Terminal Bay A,48.68826,-123.41201,0,102404
 102405,Lands End Rd at Greenpark Dr,48.68802,-123.42004,0,102405
@@ -2145,16 +2149,19 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 102409,Lands End Rd at Elderberry Way,48.69021,-123.42471,0,102409
 102410,E Sooke Rd at Whale View Cres,48.33732,-123.62065,0,102410
 102411,Otter Point Rd at Robinson Rd,48.39407,-123.77793,0,102411
+102412,W Saanich Rd at Tatlow Rd,48.68725,-123.45774,0,102412
 102413,Lands End Rd at Hedgerow Dr,48.69174,-123.42788,0,102413
 102414,E Sooke Rd at Spirit Bay Rd,48.33817,-123.60623,0,102414
 102415,Lands End Rd at Oceanspray Dr,48.69446,-123.43,0,102415
 102416,UVic Exch Bay B,48.46608,-123.30936,0,102416
 102417,UVic Exch Bay C,48.46624,-123.30916,0,102417
 102418,E Sooke Rd at Sutiacum Rd,48.34278,-123.59617,0,102418
+102419,W Saanich Rd at Brickley Close,48.69218,-123.45773,0,102419
 102420,UVic Exch Bay I,48.46604,-123.30858,0,102420
 102422,7000 Blk West Coast Rd,48.36722,-123.78389,0,102422
 102423,Lands End Rd at Howcrest Rd,48.69749,-123.43935,0,102423
 102424,Lands End Rd at Cloake Hill Rd,48.69592,-123.45187,0,102424
+102425,W Saanich Rd at Readings Dr,48.69451,-123.45775,0,102425
 102426,UVic Exch Bay F,48.46609,-123.30907,0,102426
 102428,Lands End Rd at W Saanich Rd,48.69566,-123.45739,0,102428
 102429,Lands End Rd at Seabreeze Rd,48.69728,-123.44708,0,102429
@@ -2293,6 +2300,7 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 102624,Gorge Rd E at Irma St,48.44352,-123.38727,0,102624
 102626,Gorge Rd E at Carroll St,48.44312,-123.38332,0,102626
 102618,Gorge Rd E at Jutland Rd,48.44239,-123.37799,0,102618
+100705,UVic Exch Bay N,48.46619,-123.30817,0,100705
 102643,Shelbourne St at Cedar Ave,48.45638,-123.33315,0,102643
 102633,Gorge Rd W at Admirals Rd,48.45306,-123.41918,0,102633
 102637,2100 Blk Bear Mountain Pky,48.46127,-123.52736,0,102637
@@ -2310,6 +2318,7 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 900001,Victoria Transit Centre,48.4402,-123.37192,0,900001
 102688,Cedar Hill Rd at Cedar Hill X Rd,48.46235,-123.33713,0,102688
 930002,Langford Transit Centre,48.44462,-123.51818,0,930002
+102635,Swartz Bay Ferry Terminal Bay D,48.68752,-123.41227,0,102635
 102702,Cadboro Bay Rd at Penrhyn St,48.46164,-123.29642,0,102702
 102707,Cadboro Bay Rd at Penrhyn St,48.46157,-123.29626,0,102707
 100560,Westhills Exch Bay D,48.44549,-123.53148,0,100560
@@ -2350,3 +2359,12 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding,stop_code
 102765,Birch Rd at W Saanich Rd,48.67895,-123.45846,0,102765
 102871,Glanford Ave at Kenneth St,48.46965,-123.3889,0,102871
 102778,Sooke Rd at Jacklin Rd,48.43353,-123.5137,0,102778
+101237,Colwood Exch Bay B,48.44496,-123.4663,0,101237
+102992,Jacklin Rd at Sunridge Valley Dr,48.43624,-123.5141,0,102992
+102967,Latoria Rd at Triangle Trail,48.41459,-123.52589,0,102967
+102940,Selwyn Rd at Mill Hill Rd,48.45573,-123.48686,0,102940
+102949,Quadra St at View St,48.42518,-123.35952,0,102949
+102943,Quadra St at Broughton St,48.42284,-123.36013,0,102943
+102946,Quadra St at Broughton St,48.42285,-123.3599,0,102946
+102983,Esquimalt Rd at Constance Ave,48.42977,-123.41794,0,102983
+102980,Andover Rd at Winslow Dr,48.3632,-123.68197,0,102980
